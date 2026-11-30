@@ -33,7 +33,7 @@ dotnet build src/Quantum.Mobile/Quantum.Mobile.csproj -c Debug -f net10.0-androi
 
 启动 Desktop，登录 Quantum Platform 账号并安装声明了移动页面的插件。Mobile 登录同一账号后选择在线电脑。账号菜单提供电脑切换与设置，底部导航打开插件页面，下拉页面可刷新。切换电脑前应先核对待确认的操作。
 
-默认平台为 `https://quantum.io-vii.com/`。高级设置接受自部署平台的根地址。除[回环地址](glossary.md#loopback)开发连接外，传输要求 HTTPS。账号和设备凭据使用[安全存储](glossary.md#secure-storage)。详见[登录会话](login-sessions.md)和[配置](configuration.md)。
+默认平台为 `https://quantum.io7.tech/`。高级设置接受自部署平台的根地址。除[回环地址](glossary.md#loopback)开发连接外，传输要求 HTTPS。账号和设备凭据使用[安全存储](glossary.md#secure-storage)。详见[登录会话](login-sessions.md)和[配置](configuration.md)。
 
 Debug 构建提供隔离预览与本地自动化接口，设置方式见[开发指南](development.md)。Release 构建排除这些工具。
 

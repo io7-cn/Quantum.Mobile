@@ -4,7 +4,7 @@
 
 | 设置 | 类型与默认值 | 持久化与敏感级别 |
 | --- | --- | --- |
-| 平台地址 | HTTPS 根地址，默认 `https://quantum.io-vii.com/` | 高级设置，本地偏好 `quantum.mobile.platform`，非秘密 |
+| 平台地址 | HTTPS 根地址，默认 `https://quantum.io7.tech/` | 高级设置，本地偏好 `quantum.mobile.platform`，非秘密 |
 | 语言 | `en` 或 `zh`，初始采用系统界面语言 | 登录页语言选择，`quantum.mobile.language`，非秘密 |
 | 自动检查更新 | 布尔值，默认 true | 设置，`quantum.mobile.auto-update-check`，非秘密 |
 | 账号会话 | 序列化凭据，登录前为空 | 操作系统[安全存储](glossary.md#secure-storage)，按平台隔离，秘密 |
