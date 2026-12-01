@@ -33,7 +33,7 @@ Use `dotnet run` with the same project, target and property to launch a native t
 
 Start Desktop, sign in to the Quantum Platform account, and install a plugin that declares mobile pages. Sign in to the same account in Mobile, then select an online desktop. The account menu switches desktops and opens settings. The bottom navigation opens plugin pages. Pull the page down to refresh. A pending operation must be checked before switching desktops.
 
-The default platform is `https://quantum.io-vii.com/`. Advanced settings accepts a self-hosted platform root address. Transport requires HTTPS except for [loopback](glossary.md#loopback) development addresses. Account and device credentials use [secure storage](glossary.md#secure-storage). See [login sessions](login-sessions.md) and [configuration](configuration.md).
+The default platform is `https://quantum.io7.tech/`. Advanced settings accepts a self-hosted platform root address. Transport requires HTTPS except for [loopback](glossary.md#loopback) development addresses. Account and device credentials use [secure storage](glossary.md#secure-storage). See [login sessions](login-sessions.md) and [configuration](configuration.md).
 
 Debug builds provide an isolated preview and local automation routes. Their [developer guide](development.md) describes setup. Release builds exclude these tools.
 

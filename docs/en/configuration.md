@@ -4,7 +4,7 @@
 
 | Setting | Type and default | Persistence and classification |
 | --- | --- | --- |
-| Platform address | HTTPS root address, `https://quantum.io-vii.com/` | Advanced settings, local preference `quantum.mobile.platform`, non-secret |
+| Platform address | HTTPS root address, `https://quantum.io7.tech/` | Advanced settings, local preference `quantum.mobile.platform`, non-secret |
 | Language | `en` or `zh`, initial system UI culture | Sign-in language selector, `quantum.mobile.language`, non-secret |
 | Automatic update check | Boolean, true | Settings, `quantum.mobile.auto-update-check`, non-secret |
 | Account session | Serialized account credentials, absent until login | OS [secure storage](glossary.md#secure-storage), scoped to platform, secret |
